@@ -22,10 +22,10 @@ The product backlog was designed with the following metrics:
   - Medium Risk: There is sufficient time until the task is due, the task is dependent on only a few features, and it may be moderately difficult to implement 
   - High Risk: The feature is crucial to the program and must be implelement as soon as possible as other features depend on it. It also may be very difficult to implement or involve a lot of uncertainty
   
+### Overview of the Kanban Board
 ![image](https://github.com/user-attachments/assets/31e28e68-88bd-41a0-9017-415e78a3cf01)
 
-[Images of individual issues]
-
+### Entrant Issues
 ![1](https://github.com/user-attachments/assets/4dc24f32-ac41-4b03-aeeb-3e065c605306)
 ![Screenshot 2024-10-12 at 1 16 43 PM](https://github.com/user-attachments/assets/a9920e44-fab3-42c6-a930-f53031a7e475)
 ![Screenshot 2024-10-12 at 1 25 35 PM](https://github.com/user-attachments/assets/27305785-f4ea-4f9b-8750-4bde62e32813)
@@ -51,6 +51,8 @@ The product backlog was designed with the following metrics:
 ![Screenshot 2024-10-12 at 1 22 25 PM](https://github.com/user-attachments/assets/60761336-8fdd-4119-9d03-533250bba262)
 ![Screenshot 2024-10-12 at 1 22 39 PM](https://github.com/user-attachments/assets/cd92e298-cbe4-4c12-a52d-d781a711be87)
 ![Screenshot 2024-10-12 at 1 22 57 PM](https://github.com/user-attachments/assets/7bb3a7ff-f680-4857-ae05-f172734356ad)
+
+### Organizer Issues
 ![Screenshot 2024-10-12 at 1 23 11 PM](https://github.com/user-attachments/assets/3289a0d3-fd58-4d83-baea-e6ae337ab620)
 ![Screenshot 2024-10-12 at 1 23 32 PM](https://github.com/user-attachments/assets/89b0f0cd-72d6-4d42-9115-dd86dcf38592)
 ![Screenshot 2024-10-12 at 1 23 44 PM](https://github.com/user-attachments/assets/f2071130-c22c-44cb-bdba-e27a7c9f0a15)
@@ -62,6 +64,8 @@ The product backlog was designed with the following metrics:
 ![Screenshot 2024-10-12 at 1 32 29 PM](https://github.com/user-attachments/assets/175f06bb-d6c3-4fe9-b256-554c3336a187)
 ![Screenshot 2024-10-12 at 1 30 11 PM](https://github.com/user-attachments/assets/35421366-fad7-41f7-9aeb-5a0f2a28082f)
 ![Screenshot 2024-10-12 at 1 33 02 PM](https://github.com/user-attachments/assets/ca122747-ab8d-49c1-9540-d3fda688ad47)
+
+Admin Issues
 ![Screenshot 2024-10-12 at 1 33 34 PM](https://github.com/user-attachments/assets/1498360d-3328-4b7a-b1d7-b293c2dfba63)
 ![Screenshot 2024-10-12 at 1 33 47 PM](https://github.com/user-attachments/assets/bae7206a-9135-41a6-a376-7c01e1622dad)
 ![Screenshot 2024-10-12 at 1 34 01 PM](https://github.com/user-attachments/assets/55d68f0c-5b2a-4b3d-86fa-8a834548b94e)
