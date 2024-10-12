@@ -3,7 +3,7 @@ For this project, the following components were required:
 1. [Product Backlog](#Product-Backlog)
    - Storyboards have been converted into issues as can be seen on the issues page
    - A [Kanban board](#Overview-of-the-Kanban-Board) has also been created for the issues to increase efficiency and organization
-   - Individual issues for [entrant](#Entrant-Issues), [organizer](#Organizer-Issues), [adminstrator](#Adminstrator-Issues) have also been added
+   - Individual issues for [entrants](#Entrant-Issues), [organizers](#Organizer-Issues), [administrators](#Administrator-Issues) have also been added
 2. [User Interface](#User-Interface)
    - Using Figma, we created a layout for the main user interface
    - Additionally, the diagram also demonstrates the connections betweeen different layouts
