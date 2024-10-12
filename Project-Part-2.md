@@ -22,7 +22,7 @@ The product backlog was designed with the following metrics:
 
 [Images of individual issues]
 
-![Image Alt Text](images/image.png)
+![image](images/image.png)
 
 
 ## User Interface
