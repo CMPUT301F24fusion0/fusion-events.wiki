@@ -40,5 +40,6 @@ Organizers has a similar layout to adminstrators except organizers' toolbar is d
 ## Entrants
 
 
-![Group 2289](https://github.com/user-attachments/assets/25764874-b4e8-48e8-b7fe-9ffb644c9e76)
+![Group 2289 (1)](https://github.com/user-attachments/assets/b734b85b-64fe-47c1-b25b-04003028e38c)
+
 
