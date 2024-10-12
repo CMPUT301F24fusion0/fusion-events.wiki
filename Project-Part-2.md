@@ -26,7 +26,6 @@ The product backlog was designed with the following metrics:
 ![Screenshot 2024-10-12 at 1 16 43 PM](https://github.com/user-attachments/assets/a9920e44-fab3-42c6-a930-f53031a7e475)
 ![Screenshot 2024-10-12 at 1 25 35 PM](https://github.com/user-attachments/assets/27305785-f4ea-4f9b-8750-4bde62e32813)
 ![Screenshot 2024-10-12 at 1 17 19 PM](https://github.com/user-attachments/assets/053de1c8-1669-4a72-b0a9-1e4299818e01)
-9b3cd)
 ![Screenshot 2024-10-12 at 1 17 38 PM](https://github.com/user-attachments/assets/f7b84dd3-b2ed-4e8c-b0b9-12a545a4ab7c)
 ![Screenshot 2024-10-12 at 1 17 58 PM](https://github.com/user-attachments/assets/fdcae4de-fea7-4d07-ac03-7b44767da236)
 ![Screenshot 2024-10-12 at 1 18 13 PM](https://github.com/user-attachments/assets/818b40b9-cc74-4f40-b831-c8968e78ed48)
@@ -41,9 +40,8 @@ The product backlog was designed with the following metrics:
 ![Screenshot 2024-10-12 at 1 20 33 PM](https://github.com/user-attachments/assets/097ae517-be34-40d3-aea8-068e5cea7dec)
 ![Screenshot 2024-10-12 at 1 20 55 PM](https://github.com/user-attachments/assets/71b49503-1247-4560-86e4-3e3844927b90)
 ![Screenshot 2024-10-12 at 1 21 09 PM](https://github.com/user-attachments/assets/dd954f78-d4a4-4900-a782-bb1efe25798e)
-![Screenshot 2024-10-12 at 1 21 22 PM](https://github.com/user-attachments/assets/166a39f4-bd37-4009-8fbb-2e
+![Screenshot 2024-10-12 at 1 27 31 PM](https://github.com/user-attachments/assets/790756b3-cdbe-4ceb-bb97-a0133e1c45dd)
 ![Screenshot 2024-10-12 at 1 21 40 PM](https://github.com/user-attachments/assets/8fcb55f5-e9af-4141-a3c2-ffaf26077d98)
-affabd5d8e)
 ![Screenshot 2024-10-12 at 1 22 01 PM](https://github.com/user-attachments/assets/1ba1cd24-2ce8-4005-aafc-ef80d6898237)
 ![Screenshot 2024-10-12 at 1 22 15 PM](https://github.com/user-attachments/assets/4c6dc548-5d66-4a27-a0fb-33da996f99f8)
 ![Screenshot 2024-10-12 at 1 22 25 PM](https://github.com/user-attachments/assets/60761336-8fdd-4119-9d03-533250bba262)
@@ -69,7 +67,7 @@ This is the layout for the administrators, there is a navigation bar at the bott
 
 ## Organizers
 Organizers has a similar layout to adminstrators except organizers' toolbar is different. The toolbar only has three actions, each action is labelled besides the screen it represents. As before, all users have account management.
-![Group 2291 (org)](https://github.com/user-attachments/assets/dd9fefe4-14d8-4720-b5d4-fe6fd346d1bf)
+![Group 2290 (1)](https://github.com/user-attachments/assets/79e93ad4-68e8-4842-9347-1c5ee1cbacf0)
 
 ## Entrants
 Due to the complexity of this layout, the images will be broken up into two parts. Although, most connections in the pictures are clear, two connections have been cut off by the images. They are as follows:
