@@ -10,7 +10,7 @@ For this project, the following components were required:
    - CRC cards outlining the roles and responsibilities of major classes can be found here
 4. Tool Use
    - Kanban Board: This was created using GitHub Issues and Projects
-   - User Interfaces: This was created using Figma and exported in a PNG format to paste into Github wiki
+   - User Interfaces: This was created using Figma and exported in a PNG format to paste into Github Wiki
    - CRC Cards: This was implemented using Github Wiki and written in Markdown
    
 ## Product Backlog
