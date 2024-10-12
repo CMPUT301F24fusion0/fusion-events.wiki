@@ -23,6 +23,40 @@ The product backlog was designed with the following metrics:
 [Images of individual issues]
 
 ![1](https://github.com/user-attachments/assets/4dc24f32-ac41-4b03-aeeb-3e065c605306)
+![Screenshot 2024-10-12 at 1 16 43 PM](https://github.com/user-attachments/assets/a9920e44-fab3-42c6-a930-f53031a7e475)
+![Screenshot 2024-10-12 at 1 17 00 PM](https://github.com/user-attachments/assets/7276d6a6-7677-429c-a9d7-19cd522
+![Screenshot 2024-10-12 at 1 17 19 PM](https://github.com/user-attachments/assets/053de1c8-1669-4a72-b0a9-1e4299818e01)
+9b3cd)
+![Screenshot 2024-10-12 at 1 17 38 PM](https://github.com/user-attachments/assets/f7b84dd3-b2ed-4e8c-b0b9-12a545a4ab7c)
+![Screenshot 2024-10-12 at 1 17 58 PM](https://github.com/user-attachments/assets/fdcae4de-fea7-4d07-ac03-7b44767da236)
+![Screenshot 2024-10-12 at 1 18 13 PM](https://github.com/user-attachments/assets/818b40b9-cc74-4f40-b831-c8968e78ed48)
+![Screenshot 2024-10-12 at 1 18 25 PM](https://github.com/user-attachments/assets/add81cda-9f94-488e-b2d1-69a6994aaee9)
+![Screenshot 2024-10-12 at 1 18 41 PM](https://github.com/user-attachments/assets/0ede36e0-4339-44ca-8648-3295188038a3)
+![Screenshot 2024-10-12 at 1 18 54 PM](https://github.com/user-attachments/assets/11e7ad77-0b1d-4641-88cb-af5a2cbacd00)
+![Screenshot 2024-10-12 at 1 19 07 PM](https://github.com/user-attachments/assets/ff5c648e-2dd4-413a-b95c-92116ed8706a)
+![Screenshot 2024-10-12 at 1 19 22 PM](https://github.com/user-attachments/assets/3cfe4a13-eaed-448f-9e00-af679752cea9)
+![Screenshot 2024-10-12 at 1 19 48 PM](https://github.com/user-attachments/assets/035e247f-acf7-49b8-9a7a-2a3df57f5c04)
+![Screenshot 2024-10-12 at 1 20 02 PM](https://github.com/user-attachments/assets/50a8afe0-9aae-419d-9fd9-0a5d82ed27f3)
+![Screenshot 2024-10-12 at 1 20 15 PM](https://github.com/user-attachments/assets/d18d91e0-e08f-4667-9677-a19ee90b0d75)
+![Screenshot 2024-10-12 at 1 20 33 PM](https://github.com/user-attachments/assets/097ae517-be34-40d3-aea8-068e5cea7dec)
+![Screenshot 2024-10-12 at 1 20 55 PM](https://github.com/user-attachments/assets/71b49503-1247-4560-86e4-3e3844927b90)
+![Screenshot 2024-10-12 at 1 21 09 PM](https://github.com/user-attachments/assets/dd954f78-d4a4-4900-a782-bb1efe25798e)
+![Screenshot 2024-10-12 at 1 21 22 PM](https://github.com/user-attachments/assets/166a39f4-bd37-4009-8fbb-2e
+![Screenshot 2024-10-12 at 1 21 40 PM](https://github.com/user-attachments/assets/8fcb55f5-e9af-4141-a3c2-ffaf26077d98)
+affabd5d8e)
+![Screenshot 2024-10-12 at 1 22 01 PM](https://github.com/user-attachments/assets/1ba1cd24-2ce8-4005-aafc-ef80d6898237)
+![Screenshot 2024-10-12 at 1 22 15 PM](https://github.com/user-attachments/assets/4c6dc548-5d66-4a27-a0fb-33da996f99f8)
+![Screenshot 2024-10-12 at 1 22 25 PM](https://github.com/user-attachments/assets/60761336-8fdd-4119-9d03-533250bba262)
+![Screenshot 2024-10-12 at 1 22 39 PM](https://github.com/user-attachments/assets/cd92e298-cbe4-4c12-a52d-d781a711be87)
+![Screenshot 2024-10-12 at 1 22 57 PM](https://github.com/user-attachments/assets/7bb3a7ff-f680-4857-ae05-f172734356ad)
+![Screenshot 2024-10-12 at 1 23 11 PM](https://github.com/user-attachments/assets/3289a0d3-fd58-4d83-baea-e6ae337ab620)
+![Screenshot 2024-10-12 at 1 23 32 PM](https://github.com/user-attachments/assets/89b0f0cd-72d6-4d42-9115-dd86dcf38592)
+![Screenshot 2024-10-12 at 1 23 44 PM](https://github.com/user-attachments/assets/f2071130-c22c-44cb-bdba-e27a7c9f0a15)
+![Screenshot 2024-10-12 at 1 24 04 PM](https://github.com/user-attachments/assets/0a711872-1325-4784-809e-03ee6cc91760)
+
+
+
+
 
 
 
@@ -35,12 +69,15 @@ This is the layout for the administrators, there is a navigation bar at the bott
 
 ## Organizers
 Organizers has a similar layout to adminstrators except organizers' toolbar is different. The toolbar only has three actions, each action is labelled besides the screen it represents. As before, all users have account management.
-![Group 2290 (2)](https://github.com/user-attachments/assets/effeb4a9-edf4-43cc-b468-6a326ba8706e)
-
+![Group 2290 (1)](https://github.com/user-attachments/assets/79e93ad4-68e8-4842-9347-1c5ee1cbacf0)
 
 ## Entrants
+Due to the complexity of this layout, the images will be broken up into two parts. Although, most connections in the pictures are clear, two connections have been cut off by the images. They are as follows:
+1. The 'Applied Events' page is connected to the 'Profile' page
+2. The 'Find Event by QR Code' is connected to the 'Profile' page as well via the toolbar
 
+![image](https://github.com/user-attachments/assets/0790cc27-4b03-4c7d-9d3b-1a12f6b0200f)
 
-![Group 2289 (1)](https://github.com/user-attachments/assets/b734b85b-64fe-47c1-b25b-04003028e38c)
+![image](https://github.com/user-attachments/assets/334b8c42-f45f-47b0-881f-0fe2fbd4bcc6)
 
 
