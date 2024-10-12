@@ -57,6 +57,11 @@ The product backlog was designed with the following metrics:
 ![Screenshot 2024-10-12 at 1 29 42 PM](https://github.com/user-attachments/assets/6a8ee7a3-9aa0-4519-ab52-bcfb0f991c4b)
 ![Screenshot 2024-10-12 at 1 32 29 PM](https://github.com/user-attachments/assets/175f06bb-d6c3-4fe9-b256-554c3336a187)
 ![Screenshot 2024-10-12 at 1 30 11 PM](https://github.com/user-attachments/assets/35421366-fad7-41f7-9aeb-5a0f2a28082f)
+![Screenshot 2024-10-12 at 1 33 02 PM](https://github.com/user-attachments/assets/ca122747-ab8d-49c1-9540-d3fda688ad47)
+![Screenshot 2024-10-12 at 1 33 34 PM](https://github.com/user-attachments/assets/1498360d-3328-4b7a-b1d7-b293c2dfba63)
+![Screenshot 2024-10-12 at 1 33 47 PM](https://github.com/user-attachments/assets/bae7206a-9135-41a6-a376-7c01e1622dad)
+![Screenshot 2024-10-12 at 1 34 01 PM](https://github.com/user-attachments/assets/55d68f0c-5b2a-4b3d-86fa-8a834548b94e)
+![Screenshot 2024-10-12 at 1 34 16 PM](https://github.com/user-attachments/assets/f6363ff2-f0fa-4d52-b670-9bf1ebf5fe8c)
 
 
 
@@ -66,8 +71,7 @@ There users for the app: Administrators, Organizers, and Entrants. Thus, this se
 
 ### Administrators
 This is the layout for the administrators, there is a navigation bar at the bottom which leads to the most important features for the admin. The layout below indicates which navigation bar icon leads to which screen. The account management is not labelled as those screens are the same for all users. 
-![image](https://github.com/user-attachments/assets/450c91a3-41e4-45cb-b544-0a288466e7bf)
-
+![image](https://github.com/user-attachments/assets/8005f07f-beea-44a8-ae35-031425b265fb)
 
 ## Organizers
 Organizers has a similar layout to adminstrators except organizers' toolbar is different. The toolbar only has three actions, each action is labelled besides the screen it represents. As before, all users have account management.
