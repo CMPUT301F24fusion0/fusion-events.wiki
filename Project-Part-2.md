@@ -27,3 +27,4 @@ There users for the app: Administrators, Organizers, and Entrants. Thus, this se
 
 ### Administrators
 This is the layout for the administrators, there is a navigation bar at the bottom which leads to the most important features for the admin. The layout below indicates which navigation bar icon leads to which screen.
+![image](https://github.com/user-attachments/assets/4cb67182-598a-4713-b4de-433518325156)
