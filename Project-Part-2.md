@@ -18,6 +18,6 @@ The product backlog was designed with the following metrics:
   - Medium Risk: There is sufficient time until the task is due, the task is dependent on only a few features, and it may be moderately difficult to implement 
   - High Risk: The feature is crucial to the program and must be implelement as soon as possible as other features depend on it. It also may be very difficult to implement or involve a lot of uncertainty
   
-[Image here]
+![image](https://github.com/user-attachments/assets/31e28e68-88bd-41a0-9017-415e78a3cf01)
 
 [Images of individual issues]
