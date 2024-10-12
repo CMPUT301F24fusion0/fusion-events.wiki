@@ -21,3 +21,9 @@ The product backlog was designed with the following metrics:
 ![image](https://github.com/user-attachments/assets/31e28e68-88bd-41a0-9017-415e78a3cf01)
 
 [Images of individual issues]
+
+## User Interface
+There users for the app: Administrators, Organizers, and Entrants. Thus, this section will consist of three subsections as each user has their own layout. Within each layout, certain screens are connected which indicates that the two screens can be accessed from each other. 
+
+### Administrators
+This is the layout for the administrators, there is a navigation bar at the bottom which leads to the most important features for the admin. The layout below indicates which navigation bar icon leads to which screen.
