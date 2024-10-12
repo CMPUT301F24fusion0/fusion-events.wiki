@@ -57,9 +57,6 @@ The product backlog was designed with the following metrics:
 ![Screenshot 2024-10-12 at 1 29 42 PM](https://github.com/user-attachments/assets/6a8ee7a3-9aa0-4519-ab52-bcfb0f991c4b)
 ![Screenshot 2024-10-12 at 1 32 29 PM](https://github.com/user-attachments/assets/175f06bb-d6c3-4fe9-b256-554c3336a187)
 ![Screenshot 2024-10-12 at 1 30 11 PM](https://github.com/user-attachments/assets/35421366-fad7-41f7-9aeb-5a0f2a28082f)
-![Screenshot 2024-10-12 at 1 33 02 PM](https://github.com/user-attachments/assets/ca122747-ab8d-49c1-9540-d3fda688ad47)
-
-
 
 
 
@@ -69,7 +66,8 @@ There users for the app: Administrators, Organizers, and Entrants. Thus, this se
 
 ### Administrators
 This is the layout for the administrators, there is a navigation bar at the bottom which leads to the most important features for the admin. The layout below indicates which navigation bar icon leads to which screen. The account management is not labelled as those screens are the same for all users. 
-![image](https://github.com/user-attachments/assets/8005f07f-beea-44a8-ae35-031425b265fb)
+![image](https://github.com/user-attachments/assets/450c91a3-41e4-45cb-b544-0a288466e7bf)
+
 
 ## Organizers
 Organizers has a similar layout to adminstrators except organizers' toolbar is different. The toolbar only has three actions, each action is labelled besides the screen it represents. As before, all users have account management.
