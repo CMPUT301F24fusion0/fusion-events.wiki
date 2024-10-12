@@ -63,7 +63,7 @@ There users for the app: Administrators, Organizers, and Entrants. Thus, this se
 
 ### Administrators
 This is the layout for the administrators, there is a navigation bar at the bottom which leads to the most important features for the admin. The layout below indicates which navigation bar icon leads to which screen. The account management is not labelled as those screens are the same for all users. 
-![Group 2290(ADMIN)](https://github.com/user-attachments/assets/7e90baee-47e9-425f-ad55-0c3e4d26746b)
+![image](https://github.com/user-attachments/assets/8005f07f-beea-44a8-ae35-031425b265fb)
 
 ## Organizers
 Organizers has a similar layout to adminstrators except organizers' toolbar is different. The toolbar only has three actions, each action is labelled besides the screen it represents. As before, all users have account management.
