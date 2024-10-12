@@ -24,7 +24,7 @@ The product backlog was designed with the following metrics:
 
 ![1](https://github.com/user-attachments/assets/4dc24f32-ac41-4b03-aeeb-3e065c605306)
 ![Screenshot 2024-10-12 at 1 16 43 PM](https://github.com/user-attachments/assets/a9920e44-fab3-42c6-a930-f53031a7e475)
-![Screenshot 2024-10-12 at 1 17 00 PM](https://github.com/user-attachments/assets/7276d6a6-7677-429c-a9d7-19cd522
+![Screenshot 2024-10-12 at 1 25 35 PM](https://github.com/user-attachments/assets/27305785-f4ea-4f9b-8750-4bde62e32813)
 ![Screenshot 2024-10-12 at 1 17 19 PM](https://github.com/user-attachments/assets/053de1c8-1669-4a72-b0a9-1e4299818e01)
 9b3cd)
 ![Screenshot 2024-10-12 at 1 17 38 PM](https://github.com/user-attachments/assets/f7b84dd3-b2ed-4e8c-b0b9-12a545a4ab7c)
