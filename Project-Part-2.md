@@ -38,12 +38,7 @@ Organizers has a similar layout to adminstrators except organizers' toolbar is d
 ![Group 2290 (1)](https://github.com/user-attachments/assets/79e93ad4-68e8-4842-9347-1c5ee1cbacf0)
 
 ## Entrants
-Due to the complexity of this layout, the images will be broken up into two parts. Although, most connections in the pictures are clear, two connections have been cut off by the images. They are as follows:
-1. The 'Applied Events' page is connected to the 'Profile' page
-2. The 'Find Event by QR Code' is connected to the 'Profile' page as well via the toolbar
 
-![image](https://github.com/user-attachments/assets/0790cc27-4b03-4c7d-9d3b-1a12f6b0200f)
 
-![image](https://github.com/user-attachments/assets/334b8c42-f45f-47b0-881f-0fe2fbd4bcc6)
-
+![Group 2289](https://github.com/user-attachments/assets/25764874-b4e8-48e8-b7fe-9ffb644c9e76)
 
