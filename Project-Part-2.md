@@ -42,6 +42,7 @@ The product backlog was designed with the following metrics:
 ![Screenshot 2024-10-12 at 1 20 02 PM](https://github.com/user-attachments/assets/50a8afe0-9aae-419d-9fd9-0a5d82ed27f3)
 ![Screenshot 2024-10-12 at 1 20 15 PM](https://github.com/user-attachments/assets/d18d91e0-e08f-4667-9677-a19ee90b0d75)
 ![Screenshot 2024-10-12 at 1 20 33 PM](https://github.com/user-attachments/assets/097ae517-be34-40d3-aea8-068e5cea7dec)
+### Organizer Issues
 ![Screenshot 2024-10-12 at 1 20 55 PM](https://github.com/user-attachments/assets/71b49503-1247-4560-86e4-3e3844927b90)
 ![Screenshot 2024-10-12 at 1 21 09 PM](https://github.com/user-attachments/assets/dd954f78-d4a4-4900-a782-bb1efe25798e)
 ![Screenshot 2024-10-12 at 1 27 31 PM](https://github.com/user-attachments/assets/790756b3-cdbe-4ceb-bb97-a0133e1c45dd)
@@ -51,8 +52,6 @@ The product backlog was designed with the following metrics:
 ![Screenshot 2024-10-12 at 1 22 25 PM](https://github.com/user-attachments/assets/60761336-8fdd-4119-9d03-533250bba262)
 ![Screenshot 2024-10-12 at 1 22 39 PM](https://github.com/user-attachments/assets/cd92e298-cbe4-4c12-a52d-d781a711be87)
 ![Screenshot 2024-10-12 at 1 22 57 PM](https://github.com/user-attachments/assets/7bb3a7ff-f680-4857-ae05-f172734356ad)
-
-### Organizer Issues
 ![Screenshot 2024-10-12 at 1 23 11 PM](https://github.com/user-attachments/assets/3289a0d3-fd58-4d83-baea-e6ae337ab620)
 ![Screenshot 2024-10-12 at 1 23 32 PM](https://github.com/user-attachments/assets/89b0f0cd-72d6-4d42-9115-dd86dcf38592)
 ![Screenshot 2024-10-12 at 1 23 44 PM](https://github.com/user-attachments/assets/f2071130-c22c-44cb-bdba-e27a7c9f0a15)
@@ -62,10 +61,10 @@ The product backlog was designed with the following metrics:
 ![Screenshot 2024-10-12 at 1 29 29 PM](https://github.com/user-attachments/assets/7adf64ca-f846-4a38-b041-e7dc8b9eeb30)
 ![Screenshot 2024-10-12 at 1 29 42 PM](https://github.com/user-attachments/assets/6a8ee7a3-9aa0-4519-ab52-bcfb0f991c4b)
 ![Screenshot 2024-10-12 at 1 32 29 PM](https://github.com/user-attachments/assets/175f06bb-d6c3-4fe9-b256-554c3336a187)
+
+###Admin Issues
 ![Screenshot 2024-10-12 at 1 30 11 PM](https://github.com/user-attachments/assets/35421366-fad7-41f7-9aeb-5a0f2a28082f)
 ![Screenshot 2024-10-12 at 1 33 02 PM](https://github.com/user-attachments/assets/ca122747-ab8d-49c1-9540-d3fda688ad47)
-
-Admin Issues
 ![Screenshot 2024-10-12 at 1 33 34 PM](https://github.com/user-attachments/assets/1498360d-3328-4b7a-b1d7-b293c2dfba63)
 ![Screenshot 2024-10-12 at 1 33 47 PM](https://github.com/user-attachments/assets/bae7206a-9135-41a6-a376-7c01e1622dad)
 ![Screenshot 2024-10-12 at 1 34 01 PM](https://github.com/user-attachments/assets/55d68f0c-5b2a-4b3d-86fa-8a834548b94e)
