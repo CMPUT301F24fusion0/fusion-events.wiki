@@ -82,6 +82,7 @@ Organizers has a similar layout to adminstrators except organizers' toolbar is d
 ![image](https://github.com/user-attachments/assets/c9cd48bc-8b70-4c11-846e-68f9df458554)
 
 ### Entrants
+This is the most complex layout as entrants have more customization options within their profile settings (e.g. various notification settings) and additionally, have the most functionality.
 ![Group 2289 (1)](https://github.com/user-attachments/assets/f449c86b-607b-47e4-a84a-6230c44125ec)
 
 
