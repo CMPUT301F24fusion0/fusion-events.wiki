@@ -67,8 +67,7 @@ This is the layout for the administrators, there is a navigation bar at the bott
 
 ## Organizers
 Organizers has a similar layout to adminstrators except organizers' toolbar is different. The toolbar only has three actions, each action is labelled besides the screen it represents. As before, all users have account management.
-![Group 2290 (1)](https://github.com/user-attachments/assets/79e93ad4-68e8-4842-9347-1c5ee1cbacf0)
-
+![image](https://github.com/user-attachments/assets/c9cd48bc-8b70-4c11-846e-68f9df458554)
 ## Entrants
 Due to the complexity of this layout, the images will be broken up into two parts. Although, most connections in the pictures are clear, two connections have been cut off by the images. They are as follows:
 1. The 'Applied Events' page is connected to the 'Profile' page
