@@ -77,10 +77,10 @@ There users for the app: Administrators, Organizers, and Entrants. Thus, this se
 This is the layout for the administrators, there is a navigation bar at the bottom which leads to the most important features for the admin. The layout below indicates which navigation bar icon leads to which screen. The account management is not labelled as those screens are the same for all users. 
 ![image](https://github.com/user-attachments/assets/8005f07f-beea-44a8-ae35-031425b265fb)
 
-## Organizers
+### Organizers
 Organizers has a similar layout to adminstrators except organizers' toolbar is different. The toolbar only has three actions, each action is labelled besides the screen it represents. As before, all users have account management.
 ![image](https://github.com/user-attachments/assets/c9cd48bc-8b70-4c11-846e-68f9df458554)
-## Entrants
+### Entrants
 Due to the complexity of this layout, the images will be broken up into two parts. Although, most connections in the pictures are clear, two connections have been cut off by the images. They are as follows:
 1. The 'Applied Events' page is connected to the 'Profile' page
 2. The 'Find Event by QR Code' is connected to the 'Profile' page as well via the toolbar
