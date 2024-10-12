@@ -51,9 +51,12 @@ The product backlog was designed with the following metrics:
 ![Screenshot 2024-10-12 at 1 23 32 PM](https://github.com/user-attachments/assets/89b0f0cd-72d6-4d42-9115-dd86dcf38592)
 ![Screenshot 2024-10-12 at 1 23 44 PM](https://github.com/user-attachments/assets/f2071130-c22c-44cb-bdba-e27a7c9f0a15)
 ![Screenshot 2024-10-12 at 1 24 04 PM](https://github.com/user-attachments/assets/0a711872-1325-4784-809e-03ee6cc91760)
-
-
-
+![Screenshot 2024-10-12 at 1 29 03 PM](https://github.com/user-attachments/assets/f51efedc-fd3b-4b6f-b666-452e269a040d)
+![Screenshot 2024-10-12 at 1 29 19 PM](https://github.com/user-attachments/assets/f219feb3-77c4-4eb3-8dff-05aacf990669)
+![Screenshot 2024-10-12 at 1 29 29 PM](https://github.com/user-attachments/assets/7adf64ca-f846-4a38-b041-e7dc8b9eeb30)
+![Screenshot 2024-10-12 at 1 29 42 PM](https://github.com/user-attachments/assets/6a8ee7a3-9aa0-4519-ab52-bcfb0f991c4b)
+![Screenshot 2024-10-12 at 1 29 58 PM](https://github.com/user-attachments/assets/409f97b5-43ae-41c9-aa54-ae62648
+![Screenshot 2024-10-12 at 1 30 11 PM](https://github.com/user-attachments/assets/35421366-fad7-41f7-9aeb-5a0f2a28082f)
 
 
 
