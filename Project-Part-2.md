@@ -26,5 +26,10 @@ The product backlog was designed with the following metrics:
 There users for the app: Administrators, Organizers, and Entrants. Thus, this section will consist of three subsections as each user has their own layout. Within each layout, certain screens are connected which indicates that the two screens can be accessed from each other. 
 
 ### Administrators
-This is the layout for the administrators, there is a navigation bar at the bottom which leads to the most important features for the admin. The layout below indicates which navigation bar icon leads to which screen.
+This is the layout for the administrators, there is a navigation bar at the bottom which leads to the most important features for the admin. The layout below indicates which navigation bar icon leads to which screen. The account management is not labelled as those screens are the same for all users. 
 ![image](https://github.com/user-attachments/assets/4cb67182-598a-4713-b4de-433518325156)
+
+## Organizers
+Organizers has a similar layout to adminstrators except organizers' toolbar is different. The toolbar only has three actions, each action is labelled besides the screen it represents. As before, all users have account management.
+![image](https://github.com/user-attachments/assets/eb04c8c7-beb1-4f33-bb4a-025721a94d12)
+
