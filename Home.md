@@ -4,7 +4,8 @@ Welcome to the Fusion0 wiki!
 | Name | CCID 
 |----------|----------
 | Sehej Brar    | sehejpur
-| Derin Karas    | dkaras  
+| Derin Karas    | dkaras
+| Malshaan Kodithuwakku    | kodithuw  
 
 # Project Parts
 - [Project Part 1](https://github.com/CMPUT301F24fusion0/fusion-events/blob/main/doc/team.txt)
