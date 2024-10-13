@@ -6,6 +6,7 @@ Welcome to the Fusion0 wiki!
 | Sehej Brar    | sehejpur
 | Derin Karas    | dkaras
 | Malshaan Kodithuwakku    | kodithuw  
+| Simon Haile     | sahaile
 
 # Project Parts
 - [Project Part 1](https://github.com/CMPUT301F24fusion0/fusion-events/blob/main/doc/team.txt)
