@@ -135,6 +135,7 @@ This is the most complex layout as entrants have more customization options with
 - Events
 - Organizers
 - Notifications
+- ManageImageProfile
 
 ---
 
@@ -197,6 +198,7 @@ This is the most complex layout as entrants have more customization options with
 - Organizers
 - QRCodeHandler
 - Lottery
+- GeolocationEvents
 
 ---
 
