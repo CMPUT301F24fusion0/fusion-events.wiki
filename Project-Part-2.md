@@ -87,13 +87,25 @@ There users for the app: Administrators, Organizers, and Entrants. Thus, this se
 This is the layout for the administrators, there is a navigation bar at the bottom which leads to the most important features for the admin. The layout below indicates which navigation bar icon leads to which screen. The account management is not labelled as those screens are the same for all users. 
 ![Group 2291 (3)](https://github.com/user-attachments/assets/29d091cc-696a-4c78-b6c6-30963837cda8)
 
+Below is the mockup:
+![image](https://github.com/user-attachments/assets/6e60f5e4-d3d5-4640-87cb-b7fc72a662b3)
+
+
 ### Organizers
 Organizers has a similar layout to adminstrators except organizers' toolbar is different. The toolbar only has three actions, each action is labelled besides the screen it represents. As before, all users have account management.
 ![image](https://github.com/user-attachments/assets/c9cd48bc-8b70-4c11-846e-68f9df458554)
 
+Below is the mockup:
+![image](https://github.com/user-attachments/assets/65fcaa76-dea8-4fef-aa70-8b6237e953a2)
+
+
 ### Entrants
 This is the most complex layout as entrants have more customization options within their profile settings (e.g. various notification settings) and additionally, have the most functionality.
 ![Group 2289 (1)](https://github.com/user-attachments/assets/f449c86b-607b-47e4-a84a-6230c44125ec)
+
+Below is the mockup:
+![image](https://github.com/user-attachments/assets/72aa50d3-0a46-4ea4-ba65-82dd1198fc97)
+
 
 ## Class Responsibility Collaborator Cards
 ### LoginManagement
