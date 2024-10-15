@@ -7,6 +7,8 @@ Welcome to the Fusion0 wiki!
 | Derin Karas    | dkaras
 | Malshaan Kodithuwakku    | kodithuw  
 | Simon Haile     | sahaile
+| Nimi Akinroye | takinroy
+| Ali Abouei | abouei
 
 # Project Parts
 - [Project Part 1](https://github.com/CMPUT301F24fusion0/fusion-events/blob/main/doc/team.txt)
