@@ -89,4 +89,55 @@ Organizers has a similar layout to adminstrators except organizers' toolbar is d
 This is the most complex layout as entrants have more customization options within their profile settings (e.g. various notification settings) and additionally, have the most functionality.
 ![Group 2289 (1)](https://github.com/user-attachments/assets/f449c86b-607b-47e4-a84a-6230c44125ec)
 
+## Class Responsibility Collaborator Cards
+
+| LoginManagement |  |
+| ----- | ----- |
+| Responsibilities \- Verify user credentials (i.e. device key) \- Ensures that user’s register data is stored in Firebase (i.e. name, phone number, email) \- Distinguishes roles (i.e. user can only view user settings) \- Allows users to login through their device without username and password | Collaborators \- Users \- Admin \- Profile \- Firebase |
+
+| Registration |  |
+| ----- | ----- |
+| Responsibilities \- Obtain all necessary information \- Add account to Firebase \- Give appropriate permissions \- Choose role (User/Organizer) | Collaborators \- Users \- Admin \- Organizers  \- Profile \- Firebase |
+
+| Profile |  |
+| ----- | ----- |
+| Responsibilities \- Allows users to change information about themselves such as name, email and contact information \- Display user data \- Let user opt-in/out of notifications \- Show the user’s previous/upcoming events \- Show the event hoster’s previous/upcoming events | Collaborators \- LoginManagement \- Users \- Events \- Organizers  \- Notifications  |
+
+| ManageImageProfile |  |
+| ----- | ----- |
+| Responsibilities \- Allows users to upload and change their profile picture \- Allows users to remove profile pictures \- Displays profile pictures \- Creates a deterministic profile picture if one is not provided by user | Collaborators \- LoginManagement \- Users |
+
+| Notification |  |
+| ----- | ----- |
+| Responsibilities \- Send notifications for winning and not winning the lottery, receiving notifications from organizers and admins \- Organizers can create and send out notifications to (a) chosen user(s) or to all users  \- Ensures users who opted out of notifications don’t get notifications   \- Sends notifications when an event’s status changes or a new event is published  | Collaborators \- Users \- Events \- Organizers \- Lottery   |
+
+| Lottery |  |
+| ----- | ----- |
+| Responsibilities \- Chooses *x* random users for the event  \- Handles re-selection when users cancel or decline  \- Returns lists of accepted and rejected participants  \- Lets organizers limit how many users are chosen  | Collaborators \- Users \- Events \- Organizers \- Notification  |
+
+| Events |  |
+| ----- | ----- |
+| Responsibilities \- Organizers create or update an event  \- Admins can remove events  \- Everyone can browse events \- Maintain waiting lists \- Generates event-related QR codes for user sign-ups and event details \- View region of users joining event \- See canceled events | Collaborators \- Users \- Admin \- Organizers \- QRCodeHandler \- Lottery  |
+
+| GeolocationEvents |  |
+| ----- | ----- |
+| Responsibilities \- Optionally restricts registrations based on user geolocation \- Track information regarding the event \- Inform the user that the event requires geolocation \- Obtains the user geolocation and does the math to see if the event is reasonably close to the entrant | Collaborators \- Users \- Events |
+
+| Users |  |
+| ----- | ----- |
+| Responsibilities \- Users can sign up for events \- Tracks the user’s previous/upcoming events  \- Keep track of the user’s information | Collaborators \- Profile \- LoginManagement  \- Notification \- Events \- Lottery  |
+
+| Organizers  |  |
+| ----- | ----- |
+| Responsibilities \- Track the organizer’s past/upcoming events \- See confirmed and declined participants \- Track information about the user’s information  \- Trigger lotteries and notifications \- Create and manage one facility profile | Collaborators \- Profile \- LoginManagement  \- Notification \- Events \- Lottery  \- Users \- QRCodeHandler |
+
+| Admin |  |
+| ----- | ----- |
+| Responsibilities \- Delete images, events, QR data, and profiles \- Track admin data  \- Delete facilities that violate app policy | Collaborators \- Profile \- LoginManagement  \- Events \- Users \- Organizers  |
+
+| QRCodeHandler |  |
+| ----- | ----- |
+| Responsibilities \- Generates QR codes for events. \- Decode QR codes to retrieve event details \- Validate the scanned QR codes \- Link scanned QR codes to event data \- Handle errors for invalid or unreadable QR codes | Collaborators \- Events \- Notification |
+
+
 
