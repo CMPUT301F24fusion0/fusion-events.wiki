@@ -93,8 +93,8 @@ This is the most complex layout as entrants have more customization options with
 ### LoginManagement
 #### Responsibilities
 - Verify user credentials (i.e. device key)
-- Ensure that user’s registered data is stored in Firebase (i.e. name, phone number, email)
-- Distinguish roles (i.e. user can only view user settings)
+- Gets the user’s registered data is stored in Firebase (i.e. name, phone number, email)
+- Distinguishes roles (i.e. user can only view user settings)
 - Allow users to log in through their device without username and password
 
 #### Collaborators
@@ -107,7 +107,7 @@ This is the most complex layout as entrants have more customization options with
 
 ### Registration
 #### Responsibilities
-- Obtain all necessary information
+- Obtain all necessary information from the user (show the sign-up page when the user signs up for an event)
 - Add account to Firebase
 - Give appropriate permissions
 - Choose role (User/Organizer)
