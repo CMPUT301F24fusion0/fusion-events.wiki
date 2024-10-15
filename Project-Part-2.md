@@ -88,8 +88,7 @@ This is the layout for the administrators, there is a navigation bar at the bott
 ![Group 2291 (3)](https://github.com/user-attachments/assets/29d091cc-696a-4c78-b6c6-30963837cda8)
 
 Below is the mockup:
-![image](https://github.com/user-attachments/assets/6e60f5e4-d3d5-4640-87cb-b7fc72a662b3)
-
+![image](https://github.com/user-attachments/assets/20382591-bf87-4012-9f62-914ffe681d11)
 
 ### Organizers
 Organizers has a similar layout to adminstrators except organizers' toolbar is different. The toolbar only has three actions, each action is labelled besides the screen it represents. As before, all users have account management.
