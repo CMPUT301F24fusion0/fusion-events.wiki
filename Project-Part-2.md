@@ -188,7 +188,6 @@ This is the most complex layout as entrants have more customization options with
 - Admins can remove events
 - Everyone can browse events
 - Maintain waiting lists
-- Generate event-related QR codes for user sign-ups and event details
 - View regions of users joining events
 - See canceled events
 
