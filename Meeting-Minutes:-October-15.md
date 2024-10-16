@@ -2,7 +2,7 @@
 Discussed Project Part 3 and 4, and the requirements of both parts. 
 
 # Attendence
-Derin was abset due to illness.
+Derin was absent due to illness.
 
 # Things Done Before the Meeting
 - Finished Project Part 2 including adding the individual screenshots of each layout
