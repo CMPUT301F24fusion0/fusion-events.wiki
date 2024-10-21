@@ -18,3 +18,5 @@ Welcome to the Fusion0 wiki!
 - [October 1, 2024](https://github.com/CMPUT301F24fusion0/fusion-events/wiki/Meeting-Minutes:-October-1)
 - [October 8, 2024](https://github.com/CMPUT301F24fusion0/fusion-events/wiki/Meeting-Minutes:-October-8)
 - [October 15, 2024](https://github.com/CMPUT301F24fusion0/fusion-events/wiki/Meeting-Minutes:-October-15)
+
+# Weekly Sprints
