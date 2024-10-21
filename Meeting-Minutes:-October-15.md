@@ -8,9 +8,12 @@ Derin was absent due to illness.
 - Finished Project Part 2 including adding the individual screenshots of each layout
 
 # Things to Get Done By the Next Meeting
-- Get started on Project Part 3
-- Assign the required classes/issues to each person 
-- Get started on building the classes
+- Sehej: Start on the User class, this will encompass US 01.02.01. Also, use Firebase and its corresponding class to edit/update the required features of the user. 
+- Nimi:
+- Simon:
+- Derin:
+- Ali:
+- Malshaan:
 
 # Questions/Additional Comments
 - None
