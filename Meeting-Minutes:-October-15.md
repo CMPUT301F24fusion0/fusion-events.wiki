@@ -13,7 +13,7 @@ Derin was absent due to illness.
 - Simon:
 - Derin:
 - Ali:
-- Malshaan:
+- Malshaan: Research how to use QR codes in Android Studio & begin implementing QR code classes.
 
 # Questions/Additional Comments
 - None
