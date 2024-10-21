@@ -8,7 +8,7 @@ Derin was absent due to illness.
 - Finished Project Part 2 including adding the individual screenshots of each layout
 
 # Things to Get Done By the Next Meeting
-- Sehej: Start on the User class, this will encompass US 01.02.01. Also, use Firebase and its corresponding class to edit/update the required features of the user. 
+- Sehej: Start on the User class, this will encompass US 01.02.01. Also, use Firebase and its corresponding class to edit/update the required features of the user. Get started on the Firebase class.
 - Nimi:
 - Simon:
 - Derin:
