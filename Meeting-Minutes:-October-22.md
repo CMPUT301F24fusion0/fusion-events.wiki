@@ -5,7 +5,7 @@ N/A
 N/A
 
 # Things Done Before the Meeting
-- Sehej: Finished the class that contains the User information, this is US 01.02.01. 
+- Sehej: Finished the class that contains the User information, this is US 01.02.01. Started to develop the Firebase class which will allow to add, edit, delete users.
 - Nimi:
 - Simon:
 - Derin:
