@@ -1,8 +1,8 @@
 # Summary
-Discussed Project Part 3 and 4, and the requirements of both parts. 
+N/A
 
 # Attendence
-Derin was absent due to illness.
+N/A
 
 # Things Done Before the Meeting
 - Sehej: Finished the class that contains the User information, this is US 01.02.01. 
