@@ -10,7 +10,7 @@ N/A
 - Simon:
 - Derin:
 - Ali:
-- Malshaan:
+- Malshaan: Researched QR code API in Android Studio, as well as how to implement with Firebase.
 
 # Things to Get Done By the Next Meeting
 - Sehej: Aim to complete US 01.02.02, US 01.01.01, and US 01.01.02. 
@@ -18,7 +18,7 @@ N/A
 - Simon:
 - Derin:
 - Ali:
-- Malshaan:
+- Malshaan: Complete QR stories
 
 # Questions/Additional Comments
 - None
