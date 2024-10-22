@@ -14,7 +14,7 @@ N/A
 
 # Things to Get Done By the Next Meeting
 - Sehej: Aim to complete US 01.02.02, US 01.01.01, and US 01.01.02. 
-- Nimi: Profile and ManageImageProfile and the connection between all activities as well as UI1
+- Nimi: Profile and ManageImageProfile and the connection between all activities as well as UI
 - Simon: Complete some of the remaining Events and Organizer stories (02.02.01, 02.01.03, 02.02.01, 02.03.01, 02.04.01, 02.04.02)
 - Derin: Complete geo location events
 - Ali: Complete implementation of waiting list
