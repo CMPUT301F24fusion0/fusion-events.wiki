@@ -6,7 +6,7 @@ N/A
 
 # Things Done Before the Meeting
 - Sehej: Finished the class that contains the User information, this is US 01.02.01. Started to develop the Firebase class which will allow to add, edit, delete users.
-- Nimi:
+- Nimi: Finished the LoginManagement class and began working on the Profile class
 - Simon: Began Creating Event and Organizer Classes. Specifically, US 02.01.01.
 - Derin: Began creating geo location events Specifically, US 01.07.01
 - Ali: Initial research and setup for the storyboards and event management page, including US 02.03.01 (view entrants in waiting list), US 02.05.01 (send notifications to chosen entrants), and US 02.06.01 (view final list of enrolled entrants)
@@ -14,7 +14,7 @@ N/A
 
 # Things to Get Done By the Next Meeting
 - Sehej: Aim to complete US 01.02.02, US 01.01.01, and US 01.01.02. 
-- Nimi:
+- Nimi: Profile and ManageImageProfile and the connection between all activities as well as UI1
 - Simon: Complete some of the remaining Events and Organizer stories (02.02.01, 02.01.03, 02.02.01, 02.03.01, 02.04.01, 02.04.02)
 - Derin: Complete geo location events
 - Ali: Complete implementation of waiting list
