@@ -9,7 +9,7 @@ N/A
 - Nimi:
 - Simon:
 - Derin:
-- Ali:
+- Ali: Initial research and setup for the storyboards and event management page, including US 02.03.01 (view entrants in waiting list), US 02.05.01 (send notifications to chosen entrants), and US 02.06.01 (view final list of enrolled entrants)
 - Malshaan: Researched QR code API in Android Studio, as well as how to implement with Firebase.
 
 # Things to Get Done By the Next Meeting
