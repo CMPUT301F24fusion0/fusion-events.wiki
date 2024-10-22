@@ -12,7 +12,7 @@ Derin was absent due to illness.
 - Nimi:
 - Simon:
 - Derin:
-- Ali:
+- Ali:  initial setup and research for the storyboards related to US 02.03.01 (view entrants in waiting list), US 02.05.01 (send notifications to chosen entrants), and US 02.06.01 (view final list of enrolled entrants)
 - Malshaan: Research how to use QR codes in Android Studio & begin implementing QR code classes.
 
 # Questions/Additional Comments
