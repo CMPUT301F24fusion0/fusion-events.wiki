@@ -18,7 +18,7 @@ N/A
 - Simon: Complete some of the remaining Events and Organizer stories (02.02.01, 02.01.03, 02.02.01, 02.03.01, 02.04.01, 02.04.02)
 - Derin: Complete geo location events
 - Ali: Complete implementation of waiting list
-- Malshaan: Complete QR stories
+- Malshaan: Complete QR stories 02.01.02, 02.01.01 and 03.03.02
 
 # Questions/Additional Comments
 - None
