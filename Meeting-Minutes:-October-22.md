@@ -17,7 +17,7 @@ N/A
 - Nimi:
 - Simon:
 - Derin:
-- Ali:
+- Ali: Complete implementation of waiting list
 - Malshaan: Complete QR stories
 
 # Questions/Additional Comments
