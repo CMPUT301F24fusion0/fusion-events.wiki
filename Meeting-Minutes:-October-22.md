@@ -21,4 +21,6 @@ N/A
 - Malshaan: Complete QR stories 02.01.02, 02.01.01 and 03.03.02
 
 # Questions/Additional Comments
-- None
+- What is DeviceID? Can we use Anon?
+- What does it mean for logging in? What screen should the user see first?
+  - Answer: The user should just see the app, no home screen required
