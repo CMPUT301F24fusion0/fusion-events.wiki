@@ -2,7 +2,7 @@
 Reviewed requirements for the Project Part 3 and asked questions regarding the requirements. Explored different methods to obtain the DeviceID.
 
 # Attendence
-N/A
+All were present.
 
 # Things Done Before the Meeting
 - Sehej: Finished the class that contains the User information, this is US 01.02.01. Started to develop the Firebase class which will allow to add, edit, delete users.
