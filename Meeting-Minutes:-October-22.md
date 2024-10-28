@@ -1,5 +1,5 @@
 # Summary
-N/A
+Reviewed requirements for the Project Part 3 and asked questions regarding the requirements. Explored different methods to obtain the DeviceID.
 
 # Attendence
 N/A
