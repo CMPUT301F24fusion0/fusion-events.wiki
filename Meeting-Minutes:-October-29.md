@@ -8,7 +8,7 @@ All were present.
 - Sehej: Finished the UserInfo class (US 01.02.01) and integrated it with the database. 
 - Nimi: Finished the Profile page and associated classes (US 01.02.01 and US 01.02.02) and also completed the functionality that allows users to upload a profile picture (US 01.03.01).
 - Simon:
-- Derin: 
+- Derin: Going to do admin with Malshaan
 - Ali: Implemented the waiting list functionality allowing entrants to join the waiting list for specific events (US 01.01.01). Developed the initial lottery selection system (sampleAttendees), which enables random selection  from the waiting list to ensure fair access to spots (US 02.05.02).
 - Malshaan: Created Event and QRCode classes and finished US 02.01.01, 02.01.02, and 03.03.02 
 
