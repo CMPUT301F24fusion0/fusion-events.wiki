@@ -6,7 +6,7 @@ All were present.
 
 # Things Done Before the Meeting
 - Sehej: Finished the UserInfo class (US 01.02.01) and integrated it with the database. 
-- Nimi: 
+- Nimi: Finished the Profile page and associated classes (US 01.02.01 and US 01.02.02) and also completed the functionality that allows users to upload a profile picture (US 01.03.01).
 - Simon:
 - Derin: 
 - Ali: 
@@ -14,7 +14,7 @@ All were present.
 
 # Things to Get Done By the Next Meeting
 - Sehej: Aim to complete US 01.02.02 and US 01.01.01 after collaborating with the events class. Testing is needed for the Firebase class as well.
-- Nimi: 
+- Nimi: Aim to decide on a choice of authentication and state management (US 01.07.01) and to allow a user to delete their profile picture as well as generate a profile picture based on their name (US 01.03.02 and US 01.03.03). Polish up UI for the profile page and add the navigation buttons.
 - Simon: 
 - Derin: 
 - Ali:
