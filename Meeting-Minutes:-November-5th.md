@@ -7,7 +7,7 @@ N/A
 - Sehej: 
 - Nimi: 
 - Simon:
-- Derin: Complete user stories US 01.08.01 (Entrants warned about location services, can see their eligibility to join event based on a map view which shows them the event pin, their pin and the acceptable radius around an event). This implementation will also be used with US 02.02.02.
+- Derin: Finish implementing user story US 01.08.01, which requires entrants to be notified about location services and view their eligibility to join an event. This feature includes a map view displaying both the user's location and the event location, along with an acceptable radius around the event. This implementation will also support user story US 02.02.02.
 - Ali: 
 - Malshaan: Completed user stories US 1.06.01 (entrant view event by scanning QR),  US 1.06.02 (entrant join event by scanning QR), US 2.01.01 (generate unique QR when creating event). Completed these stories while collaborating with Simon, who is responsible for event classes.
 
