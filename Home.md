@@ -13,6 +13,7 @@ Welcome to the Fusion0 wiki!
 # Project Parts
 - [Project Part 1](https://github.com/CMPUT301F24fusion0/fusion-events/blob/main/doc/team.txt)
 - [Project Part 2](https://github.com/CMPUT301F24fusion0/fusion-events/wiki/Project-Part-2)
+- [Project Part 3](https://github.com/CMPUT301F24fusion0/fusion-events/wiki/Project-Part-3)
 
 # Meeting Minutes  
 - [October 1, 2024](https://github.com/CMPUT301F24fusion0/fusion-events/wiki/Meeting-Minutes:-October-1)
