@@ -10,9 +10,25 @@ The Kanban Board has been made public and is avaliable to see. Additionally, the
 * US 1.01.02
 * US 1.02.01
 * US 1.03.01
-* US 1.03.01
-* US 1.03.01
-* US 1.03.01
+* US 1.03.02
+* US 1.03.03
+* US 1.04.01
+* US 1.04.02
+* US 1.04.03
+* US 1.06.01
+* US 1.06.02
+* US 1.07.01
+* US 1.08.01
+* US 2.01.01
+* US 2.01.02
+* US 2.01.03
+* US 2.02.03
+* US 2.03.01
+* US 2.04.01
+* US 2.05.01
+* US 2.07.01
+* US 2.07.02
+* US 2.07.03
 
 # Sprint Planning and Review
 Please view the main page to go through all of the weekly sprint plans. They are denoted as `Meeting Minutes: Month, Day`. This date corresponds with our lab date.
