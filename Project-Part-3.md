@@ -5,10 +5,11 @@ There was no major feedback to address. Most suggestions issued after Project Pa
 Please see repository for more information regarding this.
 
 # Product Backlog
-The Kanban Board has been made public and is avaliable to see. Additionally, the following user stories (US) have been completed:
+The Kanban Board has been made public and is avaliable to see. Additionally, the following user stories (US) (24) have been completed:
 * US 1.01.01
 * US 1.01.02
 * US 1.02.01
+* US 1.02.02
 * US 1.03.01
 * US 1.03.02
 * US 1.03.03
