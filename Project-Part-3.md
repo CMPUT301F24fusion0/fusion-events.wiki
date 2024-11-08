@@ -7,6 +7,12 @@ Please see repository for more information regarding this.
 # Product Backlog
 The Kanban Board has been made public and is avaliable to see. Additionally, the following user stories (US) have been completed:
 * US 1.01.01
+* US 1.01.02
+* US 1.02.01
+* US 1.03.01
+* US 1.03.01
+* US 1.03.01
+* US 1.03.01
 
 # Sprint Planning and Review
 Please view the main page to go through all of the weekly sprint plans. They are denoted as `Meeting Minutes: Month, Day`. This date corresponds with our lab date.
