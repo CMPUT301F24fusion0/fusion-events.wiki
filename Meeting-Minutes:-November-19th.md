@@ -9,7 +9,7 @@ Perform the demo and answer any questions. Additionally, obtain feedback on thin
 - Simon: 
 - Derin: 
 - Ali: 
-- Malshaan:
+- Malshaan: Created some admin UI
 
 # Things to Get Done By the Next Meeting
 - Sehej: Finish U.S 1.01.02, 1.04.01.
@@ -17,7 +17,7 @@ Perform the demo and answer any questions. Additionally, obtain feedback on thin
 - Simon: 
 - Derin: 
 - Ali:
-- Malshaan:
+- Malshaan: Add ability for admins to browse events, profiles, images, and facilities (US 03.04.01, 03.05.01, 03.06.01, 03.07.01
 
 # Questions/Additional Comments
 - N/A
