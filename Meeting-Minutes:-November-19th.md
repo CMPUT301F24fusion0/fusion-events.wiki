@@ -2,6 +2,7 @@
 Perform the demo and answer any questions. Additionally, obtain feedback on things to improve.
 
 # Attendence
+All were present.
 
 # Things Done Before the Meeting
 - Sehej: Implemented Javadocs for methods and classes that didn't already have them.
