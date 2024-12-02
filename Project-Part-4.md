@@ -12,6 +12,7 @@ Intent tests can be found in the instrumental tests and there are unit tests ava
 
 # Object-Oriented Design
 As seen in the UML, we adoped a object oriented design approach. Please see UML below:
+
 ![CMPUT301P4_UML drawio](https://github.com/user-attachments/assets/556e05fd-5fed-46d8-85bd-643490e1b9fd)
 
 Note that the UML diagram is very large. Therefore, instead of multiple parts of the UML, we've attached a link to the draw.io file here for you to scroll through at your convenience. This file is on our repository and thus, is self contained. Please go to https://app.diagrams.net/ and upload the diagram to view.
