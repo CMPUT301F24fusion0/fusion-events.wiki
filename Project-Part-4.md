@@ -1,5 +1,5 @@
 # Addressing Feedback
-One of the major pieces of feedback provided in Project Part 3 was the lack of user stories that were aimed for completion by the half-way point. These can now be seen in Project Part 3 wiki and in Half-Way Checkpoint. Additionally, we did not attach Javadocs to the Project Part 3 wiki. This is now attached to the repository.
+One of the major pieces of feedback provided in Project Part 3 was the lack of user stories that were aimed for completion by the half-way point. These can now be seen in Project Part 3 wiki and in Half-Way Checkpoint. Additionally, we did not attach Javadocs to the Project Part 3 wiki. The Javadocs `index.html` file can be found [here](https://github.com/CMPUT301F24fusion0/fusion-events/blob/main/Javadocs/index.html).
 
 # Code Base of Prototype
 Please see repository for more information regarding this.
