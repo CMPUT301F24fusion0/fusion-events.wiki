@@ -22,7 +22,7 @@ All user stories are finished. The Kanban board now has no stories in any other 
 ![image](https://github.com/user-attachments/assets/0724d4cb-8267-497e-9b08-08e32a92f803)
 
 # User Interface and Mockups
-No major changes to the user interface were made and thus, we did not update the mockups. Please see deliverables for Project Part 2 for more information regarding these mockups.
+No major changes to the user interface were made. Please see deliverables for Project Part 2 and this [figma board](https://www.figma.com/design/thHCwHFkGRlDSCuZjauWLk/Untitled?t=fPDHNUxIv9bSjG9h-1) for more information regarding these mockups.
 
 # Sprint Planning and Reviews
 Please view the main page to go through all of the weekly sprint plans. They are denoted as `Meeting Minutes: Month, Day`. This date corresponds with our lab date.
