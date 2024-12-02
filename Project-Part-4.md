@@ -15,6 +15,7 @@ As seen in the UML, we adoped a object oriented design approach. Please see UML 
 ![CMPUT301P4_UML drawio](https://github.com/user-attachments/assets/556e05fd-5fed-46d8-85bd-643490e1b9fd)
 
 Note that the UML diagram is very large. Therefore, instead of multiple parts of the UML, we've attached a link to the draw.io file here for you to scroll through at your convenience. This file is on our repository and thus, is self contained. Please go to https://app.diagrams.net/ and upload [this file](https://github.com/CMPUT301F24fusion0/fusion-events/blob/main/FUSION0%20UML%20FILE%20(DRAWIO).drawio).
+To upload click Extras -> Edit Diagram -> Paste the file -> set spinner to 'open in new window' -> OK
 
 # Product Backlog
 All user stories are finished. The Kanban board now has no stories in any other section except completed. See below for confirmation:
