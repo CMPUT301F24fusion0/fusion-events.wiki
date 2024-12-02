@@ -18,7 +18,8 @@ Note that the UML diagram is very large. Therefore, instead of multiple parts of
 **[LINK TO UML IN GOOGLE DRIVE]**
 
 # Product Backlog
-All user stories are finished. The Kanban board now has no stories in any other section except completed.
+All user stories are finished. The Kanban board now has no stories in any other section except completed. See below for confirmation:
+![image](https://github.com/user-attachments/assets/0724d4cb-8267-497e-9b08-08e32a92f803)
 
 # User Interface and Mockups
 No major changes to the user interface were made and thus, we did not update the mockups. Please see deliverables for Project Part 2 for more information regarding these mockups.
