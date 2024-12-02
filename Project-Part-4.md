@@ -12,11 +12,9 @@ Intent tests can be found in the instrumental tests and there are unit tests ava
 
 # Object-Oriented Design
 As seen in the UML, we adoped a object oriented design approach. Please see UML below:
-<br><br><br><br>
 ![CMPUT301P4_UML drawio](https://github.com/user-attachments/assets/556e05fd-5fed-46d8-85bd-643490e1b9fd)
 
 Note that the UML diagram is very large. Therefore, instead of multiple parts of the UML, we've attached a link to the draw.io file here for you to scroll through at your convenience. This file is on our repository and thus, is self contained. Please go to https://app.diagrams.net/ and upload [this file](https://github.com/CMPUT301F24fusion0/fusion-events/blob/main/FUSION0%20UML%20FILE%20(DRAWIO).drawio).
-
 
 # Product Backlog
 All user stories are finished. The Kanban board now has no stories in any other section except completed. See below for confirmation:
@@ -56,15 +54,3 @@ The Kanban Board has been made public and is avaliable to see. Additionally, the
 * 03.05.01
 * 03.06.01
 * 03.07.01
-
-
-# UML Design
-
-Below is the finalized UML Class Diagram
-![CMPUT301P4_UML drawio](https://github.com/user-attachments/assets/556e05fd-5fed-46d8-85bd-643490e1b9fd)
-
-In SVF format:
-
-
-The corresponding UML diagram file is available on draw.io using the following link:
-[UML for Fusion 0 (Draw IO File)](https://github.com/CMPUT301F24fusion0/fusion-events/blob/main/FUSION0%20UML%20FILE%20(DRAWIO).drawio)
