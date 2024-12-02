@@ -55,3 +55,13 @@ The Kanban Board has been made public and is avaliable to see. Additionally, the
 * 03.05.01
 * 03.06.01
 * 03.07.01
+
+
+# UML Design
+
+Below is the finalized UML Class Diagram
+![CMPUT301P4_UML drawio](https://github.com/user-attachments/assets/556e05fd-5fed-46d8-85bd-643490e1b9fd)
+
+The corresponding UML diagram file is available on draw.io using the following link:
+
+https://drive.google.com/file/d/1Xn_xjPaMydWFI2yPmnQ7mUP8N0G_IXFT/view?usp=sharing
