@@ -5,7 +5,7 @@ One of the major pieces of feedback provided in Project Part 3 was the lack of u
 Please see repository for more information regarding this.
 
 # Code Documentation
-Please see repository files for more information regarding this. The Javadocs can also be found in the [Javadocs folder](https://github.com/CMPUT301F24fusion0/fusion-events/blob/main/Javadocs/index.html)..
+Please see repository files for more information regarding this. The Javadocs can also be found in the [Javadocs folder](https://github.com/CMPUT301F24fusion0/fusion-events/blob/main/Javadocs/index.html).
 
 # Test Cases
 Intent tests can be found in the instrumental tests and there are unit tests avaliable for model and control classes as well.
